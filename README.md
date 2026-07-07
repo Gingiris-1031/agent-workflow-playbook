@@ -15,4 +15,4 @@ clawhub install agent-workflow-playbook        # this skill only
 
 ## License
 
-MIT-0 — by [Gingiris](https://clawhub.ai/user/gingiris) (@WeiYipei)
+MIT-0 — by [Gingiris](https://clawhub.ai/gingiris-1031) (@WeiYipei)
